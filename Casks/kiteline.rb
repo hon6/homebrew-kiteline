@@ -1,6 +1,6 @@
 cask "kiteline" do
-  version "3.49.83"
-  sha256 "73d48f21213fa0c9c81b6af301f1d26e383a9a594f08a12b64360ca77e14b191"
+  version "3.49.84"
+  sha256 "af3654d3122224f5710830b77935695fde5a806d1a41270a26d41c574a33289b"
 
   url "https://github.com/hon6/kiteline/releases/download/v#{version}/Kiteline-#{version}.dmg"
   name "Kiteline"
